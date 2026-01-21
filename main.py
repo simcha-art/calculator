@@ -49,3 +49,4 @@ print("\n--- פעולות מתקדמות ---")
 print(f"2 ^ 8 = {power(2, 8)}")
 print(f"√16 = {sqare_root(16)}")
 print(f"17 % 5 = {modulo(17, 5)}")
+
