@@ -1,11 +1,41 @@
 #מחשבון פשוט
-#גירסה 2.0
+#גירסה 3.0 - אינטראקטיבי
 
-from advanced import modulo, power, sqare_root
 from operations import add, subtract, multiply, divide
+from advanced import modulo, power, sqare_root
+from ui import get_number, show_menu
 
 print("ברוכים הבאים למחשבון")
 print("=======================================")
+
+while True:
+    choice = show_menu()
+
+    if choice == "0":
+        print("להתראות!")
+        break
+
+    if choice in [f"{i}" for i in range(1, 6)]:
+        num1 = get_number("הכנס מספר ראשון: ")
+        num2 = get_number("הכנס מספר שני: ")
+
+    if choice == "1":
+        print(f"תוצאה: {add(num1, num2)}")
+    elif choice == "2":
+        print(f"תוצאה: {subtract(num1, num2)}")
+    elif choice == "3":
+        print(f"תוצאה: {multiply(num1, num2)}")
+    elif choice == "4":
+        print(f"תוצאה: {divide(num1, num2)}")
+    elif choice == "5":
+        print(f"תוצאה: {power(num1, num2)}")
+
+    elif choice == "6":
+        num = get_number("הכנס מספר: ")
+        print(f"תוצאה: {sqare_root(num)}")
+
+    else:
+        print("בחירה לא חוקית!")
 
 # דוגמאות לכל הפעולות
 print("\n--- פעולות בסיסיות ---")
