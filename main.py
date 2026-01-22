@@ -15,7 +15,7 @@ while True:
         print("להתראות!")
         break
 
-    if choice in [f"{i}" for i in range(1, 6)]:
+    if choice in [f"{i}" for i in range(1, 7)]:
         num1 = get_number("הכנס מספר ראשון: ")
         num2 = get_number("הכנס מספר שני: ")
 
@@ -29,8 +29,10 @@ while True:
         print(f"תוצאה: {divide(num1, num2)}")
     elif choice == "5":
         print(f"תוצאה: {power(num1, num2)}")
-
     elif choice == "6":
+        print(f"תוצאה: {modulo(num1, num2)}")
+
+    elif choice == "7":
         num = get_number("הכנס מספר: ")
         print(f"תוצאה: {sqare_root(num)}")
 
