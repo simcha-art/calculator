@@ -16,6 +16,7 @@ def show_menu():
     print("3. כפל")
     print("4. חילוק")
     print("5. חזקה")
-    print("6. שורש")
+    print("6. מציאת שארית")
+    print("7. שורש")
     print("0. יציאה")
     return input("בחר פעולה: ")
